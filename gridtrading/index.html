@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>개인정보처리방침 — 그리드봇</title>
+    <style>
+      :root {
+        --bg: #f5f7fa;
+        --fg: #10232b;
+        --muted: #5a6f78;
+        --line: #d6e5eb;
+        --accent: #14324a;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0f1619;
+          --fg: #e3edf1;
+          --muted: #93a8b1;
+          --line: #22323a;
+          --accent: #9fd3f0;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        padding: 40px 20px 80px;
+        background: var(--bg);
+        color: var(--fg);
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+        line-height: 1.75;
+        -webkit-font-smoothing: antialiased;
+      }
+      main { max-width: 720px; margin: 0 auto; }
+      h1 { font-size: 28px; letter-spacing: -0.02em; margin: 0 0 6px; }
+      .sub { color: var(--muted); font-size: 14px; margin: 0 0 36px; }
+      h2 {
+        font-size: 18px;
+        margin: 36px 0 10px;
+        padding-top: 20px;
+        border-top: 1px solid var(--line);
+      }
+      p, li { font-size: 15px; }
+      ul { padding-left: 20px; }
+      .highlight {
+        background: color-mix(in srgb, var(--accent) 12%, transparent);
+        border-left: 3px solid var(--accent);
+        padding: 14px 18px;
+        border-radius: 0 8px 8px 0;
+        margin: 20px 0;
+      }
+      .highlight p { margin: 0; font-weight: 600; }
+      footer {
+        margin-top: 48px;
+        padding-top: 20px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 13px;
+      }
+      a { color: var(--accent); }
+      .back { display: inline-block; margin-bottom: 20px; font-size: 13px; text-decoration: none; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a class="back" href="../">← 전체 목록</a>
+
+      <h1>개인정보처리방침</h1>
+      <p class="sub">그리드봇 (com.handfirst.gridtrading) · 개발자 SungMin Yun (handfirst) · 시행일 2026년 11월 23일</p>
+
+      <div class="highlight">
+        <p>그리드봇은 운영자가 직접 돌리는 KODEX 200 그리드 매매 프로그램의 현황을 보고 다음 매수 주수를 바꾸는 개인용 앱입니다.
+        미리 등록된 운영자 휴대폰 번호로만 로그인할 수 있으며, 일반 사용자의 가입은 받지 않습니다.
+        광고·분석 도구는 쓰지 않습니다.</p>
+      </div>
+
+      <h2>1. 수집하는 정보</h2>
+      <ul>
+        <li><strong>휴대폰 번호</strong> — 로그인 인증에 씁니다. 등록된 번호가 아니면 인증 문자를 보내지 않고 거절합니다.</li>
+        <li><strong>인증번호와 로그인 토큰</strong> — 원문은 저장하지 않고 해시(SHA-256)만 서버에 저장합니다. 인증 요청 때의 IP 주소를 함께 기록합니다.</li>
+        <li><strong>기기 이름</strong> — 로그인한 기기를 구분하려고 제조사·모델명(예: samsung SM-S918N)을 저장합니다.</li>
+        <li><strong>알림 토큰과 알림 방식</strong> — 체결 알림을 보내기 위한 Firebase 알림 토큰과, 앱에서 고른 알림 방식(없음·조용히·진동·소리)을 저장합니다.</li>
+        <li><strong>설정 변경 기록</strong> — 앱에서 다음 매수 주수를 바꾸면 언제, 어느 로그인 기기에서, 어떤 값에서 어떤 값으로 바꿨는지 기록합니다.</li>
+        <li><strong>서버 접속 기록</strong> — 요청 주소, 응답 코드, 처리 시간, IP 주소.</li>
+      </ul>
+      <p>앱이 보여 주는 매매 내역·보유 현황·계좌 잔고는 운영자 본인의 매매 프로그램과 증권 계좌 정보이며, 앱 사용자에게서 수집하는 정보가 아닙니다.
+      연락처, 위치, 사진, 파일, 광고 ID 는 읽지 않습니다.</p>
+
+      <h2>2. 요청하는 권한</h2>
+      <ul>
+        <li><strong>알림</strong> — 설정에서 체결 알림을 켤 때만 요청합니다. 기본값은 알림 없음입니다.</li>
+        <li><strong>인터넷</strong> — 서버에서 현황을 받아 오는 데 씁니다.</li>
+      </ul>
+
+      <h2>3. 이용 목적</h2>
+      <ul>
+        <li>운영자 본인 확인(로그인)과 로그인 기기 관리</li>
+        <li>체결 알림 전달</li>
+        <li>매매 설정 변경 이력 확인과 오작동 추적</li>
+      </ul>
+
+      <h2>4. 저장 위치와 보안</h2>
+      <p>정보는 운영자가 관리하는 서버(Amazon Web Services 서울 리전)에 저장됩니다.
+      앱과 서버 사이의 모든 통신은 HTTPS(TLS)로 암호화됩니다. 로그인 토큰이 없는 요청에는 어떤 정보도 돌려주지 않습니다.</p>
+
+      <h2>5. 처리 위탁과 국외 이전</h2>
+      <p>그리드봇은 아래 업체에 정보 처리를 맡깁니다. 광고 네트워크, 분석 도구, 소셜 로그인, 결제 모듈 등 그 밖의 제3자 SDK는 포함하지 않으며,
+      수집한 정보를 판매하거나 제3자에게 제공하지 않습니다.</p>
+      <ul>
+        <li><strong>Google LLC (미국) · Firebase 클라우드 메시징</strong> — 체결 알림.
+          알림 토큰과 체결 요약(오늘 매수·매도 횟수, 순익, 체결 가격·수량)이 Google 서버를 거쳐 기기로 전달됩니다.
+          (<a href="https://firebase.google.com/support/privacy">Firebase 개인정보 보호</a>)</li>
+      </ul>
+      <p>인증 문자는 운영자의 휴대폰 회선으로 이동통신사를 통해 발송됩니다.</p>
+
+      <h2 id="delete">6. 보관 기간과 삭제</h2>
+      <ul>
+        <li>휴대폰 번호, 로그인 기기, 알림 토큰, 설정 변경 기록은 앱을 쓰는 동안 보관합니다.</li>
+        <li>인증번호는 3분 뒤 무효가 됩니다.</li>
+        <li>앱 <em>설정 → 로그아웃</em>을 누르면 그 기기의 로그인 토큰과 알림 토큰이 즉시 무효가 되고, 그 기기로는 더 이상 알림이 가지 않습니다.</li>
+        <li><strong>데이터 삭제 요청</strong>: <a href="mailto:handfirst2025@gmail.com">handfirst2025@gmail.com</a> 으로
+          앱 이름(그리드봇)과 로그인한 휴대폰 번호를 적어 보내 주세요. 확인 후 7일 안에 휴대폰 번호, 인증 기록, 로그인 기기, 알림 토큰, 설정 변경 기록을 삭제하고 회신합니다.
+          운영자 본인의 매매 기록은 앱 사용자 정보가 아니므로 삭제 대상이 아닙니다.</li>
+      </ul>
+
+      <h2>7. 아동 개인정보</h2>
+      <p>그리드봇은 운영자 개인용 앱이며 만 14세 미만 아동을 대상으로 하지 않습니다.</p>
+
+      <h2>8. 방침 변경</h2>
+      <p>이 방침이 바뀌면 이 페이지에 갱신된 내용과 시행일을 게시합니다.</p>
+
+      <h2>9. 문의</h2>
+      <p><a href="mailto:handfirst2025@gmail.com">handfirst2025@gmail.com</a></p>
+
+      <footer>그리드봇 · com.handfirst.gridtrading</footer>
+    </main>
+  </body>
+</html>
