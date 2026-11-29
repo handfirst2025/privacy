@@ -53,6 +53,7 @@ shortsstudio/index.html       쇼츠 스튜디오     (Google Play)
 | Vocabee | https://handfirst2025.github.io/privacy/vocabee/ |
 | 그리드봇 | https://handfirst2025.github.io/privacy/gridtrading/ |
 | 쇼츠 스튜디오 | https://handfirst2025.github.io/privacy/shortsstudio/ |
+| 럭키볼 | https://handfirst2025.github.io/privacy/luckyball/ |
 
 ## 앱 추가하기
 
