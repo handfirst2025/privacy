@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>개인정보처리방침 — 쇼츠 스튜디오</title>
+    <style>
+      :root {
+        --bg: #f5f7fa;
+        --fg: #10232b;
+        --muted: #5a6f78;
+        --line: #d6e5eb;
+        --accent: #5b48b8;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0f1619;
+          --fg: #e3edf1;
+          --muted: #93a8b1;
+          --line: #22323a;
+          --accent: #b9a6ff;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        padding: 40px 20px 80px;
+        background: var(--bg);
+        color: var(--fg);
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+        line-height: 1.75;
+        -webkit-font-smoothing: antialiased;
+      }
+      main { max-width: 720px; margin: 0 auto; }
+      h1 { font-size: 28px; letter-spacing: -0.02em; margin: 0 0 6px; }
+      .sub { color: var(--muted); font-size: 14px; margin: 0 0 36px; }
+      h2 {
+        font-size: 18px;
+        margin: 36px 0 10px;
+        padding-top: 20px;
+        border-top: 1px solid var(--line);
+      }
+      p, li { font-size: 15px; }
+      ul { padding-left: 20px; }
+      .highlight {
+        background: color-mix(in srgb, var(--accent) 12%, transparent);
+        border-left: 3px solid var(--accent);
+        padding: 14px 18px;
+        border-radius: 0 8px 8px 0;
+        margin: 20px 0;
+      }
+      .highlight p { margin: 0; font-weight: 600; }
+      footer {
+        margin-top: 48px;
+        padding-top: 20px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 13px;
+      }
+      a { color: var(--accent); }
+      .back { display: inline-block; margin-bottom: 20px; font-size: 13px; text-decoration: none; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a class="back" href="../">← 전체 목록</a>
+
+      <h1>개인정보처리방침</h1>
+      <p class="sub">쇼츠 스튜디오 (com.handfirst.shortsstudio) · 개발자 SungMin Yun (handfirst) · 시행일 2026년 11월 29일</p>
+
+      <div class="highlight">
+        <p>쇼츠 스튜디오는 운영자가 자기 PC에서 돌리는 영상 제작 서버(스튜디오 서버)를 폰에서 조작하는 개인용 앱입니다.
+        운영자가 발급한 접속 토큰으로만 쓸 수 있으며, 일반 사용자의 가입은 받지 않습니다.
+        광고·분석 도구는 쓰지 않습니다.</p>
+      </div>
+
+      <h2>1. 수집하는 정보</h2>
+      <ul>
+        <li><strong>접속 토큰</strong> — 앱에 입력한 서버 주소와 토큰은 이 기기의 앱 저장소에만 저장되고, 요청마다 스튜디오 서버로 보내 본인 확인에 씁니다.</li>
+        <li><strong>대화 내용</strong> — 대화 탭에서 입력한 메시지와, 도구 사용 허락·질문에 대한 답을 스튜디오 서버로 보냅니다. 서버는 이를 대화 기록 파일로 저장합니다.</li>
+        <li><strong>작업 조작 기록</strong> — 진행 탭에서 작업을 중지하거나 순서를 바꾸거나 큐를 일시정지하면 그 요청이 서버 기록에 남습니다.</li>
+        <li><strong>서버 접속 기록</strong> — 로그인 실패 시의 IP 주소와 요청 처리 기록.</li>
+      </ul>
+      <p>앱이 보여 주는 GPU 작업 목록과 대화 기록은 운영자 본인의 작업 정보입니다.
+      연락처, 위치, 사진, 파일, 마이크, 카메라, 광고 ID 는 읽지 않습니다.</p>
+
+      <h2>2. 요청하는 권한</h2>
+      <ul>
+        <li><strong>인터넷</strong> — 스튜디오 서버와 통신하는 데만 씁니다. 그 밖의 권한은 요청하지 않습니다.</li>
+      </ul>
+
+      <h2>3. 이용 목적</h2>
+      <ul>
+        <li>운영자 본인 확인(접속 토큰)</li>
+        <li>운영자의 지시를 영상 제작 작업(Claude Code)에 전달하고 결과를 보여 주기</li>
+        <li>GPU 작업 큐 조회·중지·순서 변경과 오작동 추적</li>
+      </ul>
+
+      <h2>4. 저장 위치와 보안</h2>
+      <p>정보는 운영자가 관리하는 PC(대한민국)의 스튜디오 서버에 저장됩니다.
+      앱과 서버 사이의 모든 통신은 HTTPS(TLS)로 암호화됩니다. 토큰이 없는 요청에는 어떤 정보도 돌려주지 않습니다.</p>
+
+      <h2>5. 처리 위탁과 국외 이전</h2>
+      <p>쇼츠 스튜디오는 아래 업체에 정보 처리를 맡깁니다. 광고 네트워크, 분석 도구, 소셜 로그인, 결제 모듈, 푸시 알림 등 그 밖의 제3자 SDK는 포함하지 않으며,
+      수집한 정보를 판매하거나 제3자에게 제공하지 않습니다.</p>
+      <ul>
+        <li><strong>Anthropic PBC (미국) · Claude</strong> — 대화 탭에서 보낸 메시지는 스튜디오 서버의 Claude Code 를 거쳐 답변 생성을 위해 Anthropic 으로 전송됩니다.
+          (<a href="https://www.anthropic.com/legal/privacy">Anthropic 개인정보 처리방침</a>)</li>
+      </ul>
+
+      <h2 id="delete">6. 보관 기간과 삭제</h2>
+      <ul>
+        <li>대화 기록과 작업 기록은 운영자가 지울 때까지 보관합니다. 끝난 GPU 작업 기록은 7일 뒤 자동 삭제됩니다.</li>
+        <li>앱 <em>메뉴 → 서버 설정 → 로그아웃</em>을 누르면 이 기기에 저장된 토큰이 지워집니다. 앱을 지우면 서버 주소와 토큰도 함께 지워집니다.</li>
+        <li><strong>데이터 삭제 요청</strong>: <a href="mailto:handfirst2025@gmail.com">handfirst2025@gmail.com</a> 으로
+          앱 이름(쇼츠 스튜디오)과 사용한 기간을 적어 보내 주세요. 확인 후 7일 안에 해당 대화 기록과 접속 기록을 삭제하고 회신합니다.</li>
+      </ul>
+
+      <h2>7. 아동 개인정보</h2>
+      <p>쇼츠 스튜디오는 운영자 개인용 앱이며 만 14세 미만 아동을 대상으로 하지 않습니다.</p>
+
+      <h2>8. 방침 변경</h2>
+      <p>이 방침이 바뀌면 이 페이지에 갱신된 내용과 시행일을 게시합니다.</p>
+
+      <h2>9. 문의</h2>
+      <p><a href="mailto:handfirst2025@gmail.com">handfirst2025@gmail.com</a></p>
+
+      <footer>쇼츠 스튜디오 · com.handfirst.shortsstudio</footer>
+    </main>
+  </body>
+</html>

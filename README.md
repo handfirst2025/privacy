@@ -27,6 +27,7 @@ diet/index.html               식단톡            (Google Play)
 chatmemo/index.html           챗메모            (Google Play)
 vocabee/index.html            Vocabee          (Google Play)
 gridtrading/index.html        그리드봇          (Google Play)
+shortsstudio/index.html       쇼츠 스튜디오     (Google Play)
 ```
 
 | 앱 | 제출용 URL |
@@ -51,6 +52,7 @@ gridtrading/index.html        그리드봇          (Google Play)
 | 챗메모 | https://handfirst2025.github.io/privacy/chatmemo/ |
 | Vocabee | https://handfirst2025.github.io/privacy/vocabee/ |
 | 그리드봇 | https://handfirst2025.github.io/privacy/gridtrading/ |
+| 쇼츠 스튜디오 | https://handfirst2025.github.io/privacy/shortsstudio/ |
 
 ## 앱 추가하기
 
