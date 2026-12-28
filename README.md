@@ -54,11 +54,8 @@ finddiff/index.html           틀린그림찾기      (Google Play)
 | Vocabee | https://handfirst2025.github.io/privacy/vocabee/ |
 | 그리드봇 | https://handfirst2025.github.io/privacy/gridtrading/ |
 | 쇼츠 스튜디오 | https://handfirst2025.github.io/privacy/shortsstudio/ |
-<<<<<<< Updated upstream
 | 럭키볼 | https://handfirst2025.github.io/privacy/luckyball/ |
-=======
 | 틀린그림찾기 | https://handfirst2025.github.io/privacy/finddiff/ |
->>>>>>> Stashed changes
 
 ## 앱 추가하기
 
